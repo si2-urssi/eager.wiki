@@ -1,0 +1,3 @@
+Quick protocols to get data on software awarded grants
+- [Protocol to search repositories for mentions of NSF awards](https://docs.google.com/document/d/1Kdue9Luv7VtTSEUFwxkrhzyEXqoOZRwg5RI15mtOyMQ/edit) + [dataset](https://docs.google.com/spreadsheets/d/1cwqPboo7DDddazMrfEpaM44NNGt1U58NEIlIHL4v-I0/edit#gid=0)
+- [Protocol for coding and analysis of CISE awards](https://docs.google.com/document/d/1AwsspB-vWK9mrSWKoeTMZUnsAY4SHPT6ptJCGiWpBUI/edit) + [dataset](https://docs.google.com/spreadsheets/d/1HslDAd_i2yuaCC53sd1kvmkpRjI7JNiI5gfylWWwGfw/edit#gid=0)
